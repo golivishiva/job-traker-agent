@@ -1,0 +1,48 @@
+{
+  "is_template": true,
+  "name": "G Shivaji",
+  "email": "your.email@example.com",
+  "phone": "+91-XXXXXXXXXX",
+  "education": "B.Tech in Artificial Intelligence & Machine Learning, Your College Name",
+  "links": {
+    "GitHub": "https://github.com/your-username",
+    "LinkedIn": "https://linkedin.com/in/your-username"
+  },
+  "skills": [
+    "Python",
+    "SQL",
+    "Machine Learning",
+    "Pandas",
+    "NumPy",
+    "Scikit-learn",
+    "Streamlit",
+    "Git",
+    "Communication"
+  ],
+  "bullets": [
+    {
+      "text": "Built a machine learning model in Python (Scikit-learn, Pandas) that predicts <what> with <X>% accuracy.",
+      "skills": [
+        "Python",
+        "Machine Learning",
+        "Scikit-learn",
+        "Pandas"
+      ]
+    },
+    {
+      "text": "Developed a <project name> web app with Streamlit and SQL to <what it does>.",
+      "skills": [
+        "Streamlit",
+        "SQL",
+        "Python"
+      ]
+    },
+    {
+      "text": "Completed an internship project using <tech> to <result>.",
+      "skills": [
+        "Git",
+        "Python"
+      ]
+    }
+  ]
+}

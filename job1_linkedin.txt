@@ -1,0 +1,13 @@
+AI Engineer Intern
+New job
+Company: ABC Technologies
+Location: Hyderabad
+Stipend: ₹25,000/month
+Deadline: 20 December 2026
+Required skills:
+
+* Python
+* Machine Learning
+* LangChain
+* SQL
+* Communication skills

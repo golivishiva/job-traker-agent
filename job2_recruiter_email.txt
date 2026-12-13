@@ -1,0 +1,13 @@
+From: Priya Sharma <priya.sharma@zenithsoft.in>
+Subject: Data Science Internship at Zenith Software - Apply by Dec 28, 2026
+
+Hi,
+
+Zenith Software is hiring a Data Science Intern for our Bengaluru office.
+You will work with Pandas, NumPy, Scikit-learn and Power BI, and should be comfortable
+with SQL and statistics. Stipend: Rs. 20,000 per month.
+
+Please send your resume to priya.sharma@zenithsoft.in on or before 28/12/2026.
+
+Regards,
+Priya Sharma

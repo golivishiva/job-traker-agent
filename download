@@ -1,0 +1,7 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+data/tracker.db
+.pytest_cache/
+tracker_export.csv
